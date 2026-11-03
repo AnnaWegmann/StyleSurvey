@@ -17,12 +17,20 @@ The following will probably be removed with upcoming releases (discontinued):
 If you find these resources useful, consider citing our paper.
 
 ```latex
-@inproceedings{
-	title={A Survey on Representing Linguistic Style: {C}hallenges and Opportunities},
-	url = {https://annawegmann.github.io/pdf/Style_Survey_preprint.pdf},
-	author = {Wegmann, Anna and Aggazzotti, Cristina and Soto, Rafael Rivera and Nguyen, Dong},
-	year = {2026},
-    booktitle = {To appear at EMNLP 2026}
+@inproceedings{wegmann-etal-2026-survey,
+    title = "A Survey on Representing Linguistic Style: Challenges and Opportunities",
+    author = "Wegmann, Anna  and
+      Aggazzotti, Cristina  and
+      Rivera Soto, Rafael Alberto  and
+      Nguyen, Dong",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-main.295/",
+    doi = "10.18653/2026.emnlp-main.295",
+    pages = "6772--6806",
 }
 ```
 
