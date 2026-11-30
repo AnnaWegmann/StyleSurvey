@@ -1712,6 +1712,13 @@ To filter the table, start typing in the search box below; click any column head
       <td>2023</td>
       <td>Natural Language Engineering 29(4): 849-908</td>
     </tr>
+    <tr>
+      <td><span class="has-tooltip"><em>Extracting Lexical Features from Dialects via Interpretable Dialect Classifiers</em><span class="tooltip">Identifying linguistic differences between dialects of a language often requires expert knowledge and meticulous human analysis. This is largely due to the complexity and nuance involved in studying various dialects. We present a novel approach to extract distinguishing lexical features of dialects by utilizing interpretable dialect classifiers, even in the absence of human experts. We explore both post-hoc and intrinsic approaches to interpretability, conduct experiments on Mandarin, Italian, and Low Saxon, and experimentally demonstrate that our method successfully identifies key language-specific lexical features that contribute to dialectal variations.</span></span></td>
+      <td>Roy Xie, Orevaoghene Ahia, Yulia Tsvetkov, and Antonios Anastasopoulos</td>
+      <td><a href="https://aclanthology.org/2024.naacl-short.5/">link</a></td>
+      <td>2024</td>
+      <td>NAACL 2024 (Short)</td>
+    </tr>
   </tbody>
 </table>
 
